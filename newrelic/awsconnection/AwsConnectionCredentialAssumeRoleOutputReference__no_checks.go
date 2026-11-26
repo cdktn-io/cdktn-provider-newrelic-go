@@ -59,10 +59,6 @@ func (j *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) validateSet
 	return nil
 }
 
-func (j *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) validateSetExternalIdParameters(val *string) error {
-	return nil
-}
-
 func (j *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) validateSetInternalValueParameters(val *AwsConnectionCredentialAssumeRole) error {
 	return nil
 }

@@ -29,8 +29,6 @@ type AwsConnectionCredentialAssumeRoleOutputReference interface {
 	// Experimental.
 	CreationStack() *[]*string
 	ExternalId() *string
-	SetExternalId(val *string)
-	ExternalIdInput() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() *AwsConnectionCredentialAssumeRole
@@ -70,7 +68,6 @@ type AwsConnectionCredentialAssumeRoleOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	ResetExternalId()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -121,16 +118,6 @@ func (j *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) ExternalId(
 	_jsii_.Get(
 		j,
 		"externalId",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) ExternalIdInput() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"externalIdInput",
 		&returns,
 	)
 	return returns
@@ -242,17 +229,6 @@ func (j *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference)SetComplexOb
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
-		val,
-	)
-}
-
-func (j *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference)SetExternalId(val *string) {
-	if err := j.validateSetExternalIdParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"externalId",
 		val,
 	)
 }
@@ -485,14 +461,6 @@ func (a *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) Interpolati
 	)
 
 	return returns
-}
-
-func (a *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) ResetExternalId() {
-	_jsii_.InvokeVoid(
-		a,
-		"resetExternalId",
-		nil, // no parameters
-	)
 }
 
 func (a *jsiiProxy_AwsConnectionCredentialAssumeRoleOutputReference) Resolve(context cdktn.IResolveContext) interface{} {
